@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="200dp"
+    android:height="200dp"
+    android:viewportWidth="200"
+    android:viewportHeight="200">
+
+    <!-- Outer circle -->
+    <path
+        android:fillColor="@color/compass_background"
+        android:strokeColor="@color/compass_border"
+        android:strokeWidth="2"
+        android:pathData="M 100,5 A 95,95 0 1,1 99.9,5 Z" />
+
+    <!-- Direction markers -->
+    <path
+        android:strokeColor="@color/compass_marker"
+        android:strokeWidth="2"
+        android:pathData="M 100,10 L 100,20 M 100,180 L 100,190 M 10,100 L 20,100 M 180,100 L 190,100" />
+
+    <!-- N indicator -->
+    <path
+        android:fillColor="@color/compass_north_indicator"
+        android:pathData="M 90,25 L 100,15 L 110,25 M 100,15 L 100,25" />
+
+    <!-- E indicator -->
+    <path
+        android:fillColor="@color/compass_direction_indicator"
+        android:pathData="M 160,100 L 170,100 L 165,95 L 165,105 Z" />
+
+    <!-- S indicator -->
+    <path
+        android:fillColor="@color/compass_direction_indicator"
+        android:pathData="M 90,175 L 100,185 L 110,175 M 100,185 L 100,175" />
+
+    <!-- W indicator -->
+    <path
+        android:fillColor="@color/compass_direction_indicator"
+        android:pathData="M 30,100 L 40,100 L 35,95 L 35,105 Z" />
+
+</vector>

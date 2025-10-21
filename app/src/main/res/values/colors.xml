@@ -1,0 +1,66 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Basic Colors -->
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+    <color name="transparent">#00000000</color>
+
+    <!-- Compass App Theme Colors -->
+    <color name="primary">#FF1A1A1A</color>
+    <color name="primary_dark">#FF000000</color>
+    <color name="primary_light">#FF424242</color>
+    <color name="accent">#FFBB86FC</color>
+    <color name="background">#FF121212</color>
+    <color name="surface">#FF1E1E1E</color>
+    <color name="on_primary">#FFFFFFFF</color>
+    <color name="on_background">#FFFFFFFF</color>
+    <color name="on_surface">#FFFFFFFF</color>
+
+    <!-- Compass Specific Colors -->
+    <color name="compass_background">#FF1E1E1E</color>
+    <color name="compass_border">#FFFFFFFF</color>
+    <color name="compass_needle_north">#FFFF0000</color>
+    <color name="compass_needle_south">#FFFFFFFF</color>
+    <color name="compass_needle_center">#FF333333</color>
+    <color name="compass_marker">#FFFFFFFF</color>
+    <color name="compass_text_primary">#FFFFFFFF</color>
+    <color name="compass_text_secondary">#B3FFFFFF</color>
+    <color name="compass_north_indicator">#FFFF0000</color>
+    <color name="compass_direction_indicator">#FFFFFFFF</color>
+
+    <!-- Status Colors -->
+    <color name="error">#FFFF5252</color>
+    <color name="success">#FF69F0AE</color>
+    <color name="warning">#FFFFB74D</color>
+    <color name="info">#FF40C4FF</color>
+
+    <!-- Material Design Colors -->
+    <color name="purple_200">#FFBB86FC</color>
+    <color name="purple_500">#FF6200EE</color>
+    <color name="purple_700">#FF3700B3</color>
+    <color name="teal_200">#FF03DAC5</color>
+    <color name="teal_700">#FF018786</color>
+    <color name="blue_200">#FF90CAF9</color>
+    <color name="blue_500">#FF2196F3</color>
+    <color name="blue_700">#FF1976D2</color>
+    <color name="red_500">#FFF44336</color>
+    <color name="green_500">#FF4CAF50</color>
+    <color name="yellow_500">#FFFFEB3B</color>
+    <color name="orange_500">#FFFF9800</color>
+
+    <!-- Gray Scale -->
+    <color name="gray_50">#FFFAFAFA</color>
+    <color name="gray_100">#FFF5F5F5</color>
+    <color name="gray_200">#FFEEEEEE</color>
+    <color name="gray_300">#FFE0E0E0</color>
+    <color name="gray_400">#FFBDBDBD</color>
+    <color name="gray_500">#FF9E9E9E</color>
+    <color name="gray_600">#FF757575</color>
+    <color name="gray_700">#FF616161</color>
+    <color name="gray_800">#FF424242</color>
+    <color name="gray_900">#FF212121</color>
+
+    <!-- Gradient Colors -->
+    <color name="gradient_start">#FF0F0F0F</color>
+    <color name="gradient_end">#FF2D2D2D</color>
+</resources>
