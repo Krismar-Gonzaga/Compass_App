@@ -44,11 +44,23 @@
         android:id="@+id/directionText"
         android:layout_width="wrap_content"
         android:layout_height="wrap_content"
-        android:text="N (0.0°)"
+        android:layout_marginLeft="1dp"
+        android:layout_marginTop="20dp"
+        android:layout_marginBottom="10dp"
+        android:text="N"
+        android:textColor="@color/black"
+        android:textSize="24sp"
+        android:textStyle="bold" />
+
+    <TextView
+        android:id="@+id/degreesText"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="(0.0°)"
         android:textSize="24sp"
         android:textColor="@color/black"
         android:textStyle="bold"
-        android:layout_marginTop="20dp"
+        android:layout_marginTop="1dp"
         android:layout_marginBottom="10dp" />
 
     <TextView
